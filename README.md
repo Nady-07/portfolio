@@ -6,9 +6,9 @@
 ![GitHub Pages](https://img.shields.io/badge/HOSTING-GITHUB_PAGES-0B0B0B?style=flat-square&labelColor=1D1D1D)
 ![License](https://img.shields.io/badge/LICENSE-MIT-3D3D3D?style=flat-square&labelColor=1D1D1D)
 
-Source code for my live **Data & Business Intelligence (BI) Analyst portfolio** hosted on GitHub Pages: **[nady-07.github.io/portfolio](https://nady-07.github.io/portfolio/)**.
+Source code for my live **Data & Business Intelligence (BI) Analyst portfolio** hosted on GitHub Pages: **[mohamedalnady.com](https://mohamedalnady.com/)**.
 
-[Live Portfolio ↗](https://nady-07.github.io/portfolio/) · [Download CV (PDF)](https://nady-07.github.io/portfolio/cv/Mohamed_Alnady_CV.pdf) · [Interactive CV](https://nady-07.github.io/portfolio/cv/Mohamed_Alnady_CV.html) · [GitHub Profile](https://github.com/Nady-07)
+[Live Portfolio ↗](https://mohamedalnady.com/) · [Download CV (PDF)](https://mohamedalnady.com/cv/Mohamed_Alnady_CV.pdf) · [Interactive CV](https://mohamedalnady.com/cv/Mohamed_Alnady_CV.html) · [GitHub Profile](https://github.com/Nady-07)
 
 ---
 
@@ -64,4 +64,4 @@ Licensed under the [MIT License](./LICENSE).
 ---
 
 **Mohamed Al Nady** — *Data & Business Intelligence Analyst*  
-[Live Portfolio ↗](https://nady-07.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
+[Live Portfolio ↗](https://mohamedalnady.com/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
